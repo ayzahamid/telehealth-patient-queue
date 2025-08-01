@@ -68,8 +68,6 @@ npm install
 4. Run the development server:
 
 ```bash
-yarn dev
-# or
 npm run dev
 ```
 
@@ -182,7 +180,7 @@ After running the setup commands:
 
 1. **Check Tables**: Go to Database → Tables and verify `patients` and `bookings` tables exist
 2. **View Sample Data**: Use `npm run db:studio` to open Prisma Studio and browse your data
-3. **Test the App**: Run `yarn dev` and try logging in with test credentials
+3. **Test the App**: Run `npm run dev` and try logging in with test credentials
 
 ### Test User Credentials
 
@@ -340,10 +338,7 @@ src/
 
 ### Development
 
-- `yarn dev` - Start development server
-- `yarn build` - Build for production
-- `yarn start` - Start production server
-- `yarn lint` - Run ESLint
+- `npm run dev` - Start development server
 
 ### Database Management
 
